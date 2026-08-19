@@ -1,3 +1,7 @@
+/**
+ * FridgePolice visual system: Evidence Board — editorial information design with
+ * ink navy, warm parchment, and fridge-teal confirmation states.
+ */
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
